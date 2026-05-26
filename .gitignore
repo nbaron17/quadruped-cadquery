@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# CadQuery / CAD outputs — regenerate with: python -m robot.export_parts
+robot_parts/
+*.stl
+*.step
+
+# BoM CSV — regenerate with: python -m robot.bom
+bom.csv
+
+# Conda / venv
+.env
+env/
+venv/
+
+# IDE
+.vscode/
+*.swp
