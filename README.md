@@ -2,6 +2,8 @@
 
 Parametric 3D-printable quadruped robot modelled in [CadQuery](https://cadquery.readthedocs.io/). 12× MG996R servos, 3-DOF per leg, designed for a standard 220×220 mm print bed.
 
+![Quadruped CAD preview](docs/quadruped.png)
+
 ## Project structure
 
 ```
